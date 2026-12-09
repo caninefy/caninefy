@@ -2,6 +2,8 @@
 
 <div align="center">
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31gtdc7xqrtayzdss6ymxx4g44ke&cover_image=true&theme=natemoo-re&show_offline=false&background_color=292929&interchange=false&profanity=true&hide_remaster=true&bar_color=aaacaa&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31gtdc7xqrtayzdss6ymxx4g44ke&redirect=true)
+
 ![img](https://64.media.tumblr.com/55cd49f6b15bbbfb649245e08d7520e1/f19c41b7e7a674ab-9e/s400x600/3b767f640ad60d593e1accc66f9da4c8b385d82e.pnj)
 
 ︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵
